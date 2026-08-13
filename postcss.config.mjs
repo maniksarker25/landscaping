@@ -1,3 +1,4 @@
+import { createRequire } from "module";
 
 
 /** @type {import('postcss-load-config').Config} */
@@ -7,5 +8,5 @@ const config = {
     autoprefixer: {},
   },
 };
-
+// nice
 export default config;
